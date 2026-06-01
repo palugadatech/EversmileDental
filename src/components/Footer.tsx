@@ -77,7 +77,7 @@ const Footer: React.FC = () => {
             <h3 className="text-lg font-bold text-slate-800">Quick Location</h3>
             <div className="rounded-[2rem] overflow-hidden h-48 shadow-soft grayscale hover:grayscale-0 transition-all duration-700">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.758414441584!2d107.5878482!3d-6.9195191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7f101282265%3A0x6d8594d249f03227!2sEversmile%20Dental!5e0!3m2!1sen!2sid!4v1717210000000!5m2!1sen!2sid" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.741022838426!2d107.58331207573934!3d-6.924002667771746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7dd9e4dcd6d%3A0x56004460207bc3e!2sEversmile%20Dental%20%7C%20Dokter%20Gigi%20Bandung!5e0!3m2!1sen!2sid!4v1717215000000!5m2!1sen!2sid" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
